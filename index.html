@@ -803,14 +803,13 @@
 
       .service-tabs {
         display: flex;
+        flex-wrap: wrap;
         gap: 0.5rem;
-        padding-bottom: 0.3rem;
-        overflow-x: auto;
-        scrollbar-width: thin;
+        overflow: visible;
       }
 
       .service-tab {
-        flex: 0 0 auto;
+        flex: 1 1 220px;
         padding: 0.7rem 0.9rem;
         border: 1px solid var(--line);
         border-radius: 999px;
@@ -1479,10 +1478,12 @@
 
         .service-tabs {
           flex-direction: column;
+          flex-wrap: nowrap;
           overflow: visible;
         }
 
         .service-tab {
+          flex: 0 0 auto;
           width: 100%;
           padding: 0.9rem 1rem;
           border-radius: var(--radius-sm);
