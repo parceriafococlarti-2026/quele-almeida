@@ -1,0 +1,2481 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Quele Almeida é terapeuta capilar em Dias d'Ávila, Bahia. Avaliação individual e cuidados personalizados para o couro cabeludo e os fios."
+    />
+    <meta name="theme-color" content="#fffdf9" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Quele Almeida | Terapia Capilar" />
+    <meta
+      property="og:description"
+      content="Saúde capilar com cuidado, técnica e atendimento personalizado."
+    />
+    <title>Quele Almeida | Terapia Capilar em Dias d'Ávila</title>
+
+    <style>
+      :root {
+        --paper: #fffdf9;
+        --paper-warm: #faf5ee;
+        --sand: #f1e7da;
+        --sand-deep: #d2bba2;
+        --clay: #a97b5e;
+        --brown: #6b4c3b;
+        --brown-dark: #382820;
+        --ink-soft: #725f55;
+        --white: #ffffff;
+        --line: rgba(107, 76, 59, 0.16);
+        --shadow-sm: 0 12px 30px rgba(56, 40, 32, 0.08);
+        --shadow-lg: 0 28px 70px rgba(56, 40, 32, 0.14);
+        --radius-sm: 14px;
+        --radius-md: 24px;
+        --radius-lg: 36px;
+        --font-display: Georgia, "Times New Roman", serif;
+        --font-body:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        --container: 1180px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 92px;
+        scrollbar-color: var(--sand-deep) var(--paper-warm);
+        scrollbar-width: thin;
+      }
+
+      ::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: var(--paper-warm);
+      }
+
+      ::-webkit-scrollbar-thumb {
+        border: 3px solid var(--paper-warm);
+        border-radius: 999px;
+        background: var(--sand-deep);
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--brown);
+      }
+
+      ::-webkit-scrollbar-corner {
+        background: var(--paper-warm);
+      }
+
+      body {
+        margin: 0;
+        color: var(--brown-dark);
+        background: var(--paper);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body.menu-open {
+        overflow: hidden;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      button,
+      input {
+        font: inherit;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .icon-sprite {
+        position: absolute;
+        width: 0;
+        height: 0;
+        overflow: hidden;
+      }
+
+      .whatsapp-icon {
+        width: 1.15rem;
+        height: 1.15rem;
+        flex: 0 0 auto;
+        fill: currentColor;
+      }
+
+      :focus-visible {
+        outline: 3px solid rgba(169, 123, 94, 0.48);
+        outline-offset: 4px;
+      }
+
+      .skip-link {
+        position: fixed;
+        z-index: 999;
+        top: 0.75rem;
+        left: 0.75rem;
+        padding: 0.75rem 1rem;
+        border-radius: 999px;
+        color: var(--white);
+        background: var(--brown-dark);
+        transform: translateY(-160%);
+        transition: transform 180ms ease;
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .container {
+        width: min(calc(100% - 2rem), var(--container));
+        margin-inline: auto;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin: 0 0 1rem;
+        color: var(--brown);
+        font-size: 0.73rem;
+        font-weight: 750;
+        line-height: 1.2;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 30px;
+        height: 1px;
+        background: currentColor;
+        content: "";
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-display);
+        font-weight: 400;
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+
+      h1 {
+        margin-bottom: 1.3rem;
+        font-size: clamp(2.55rem, 11vw, 4.8rem);
+      }
+
+      h2 {
+        margin-bottom: 1rem;
+        font-size: clamp(2.1rem, 8vw, 3.8rem);
+      }
+
+      h3 {
+        margin-bottom: 0.7rem;
+        font-size: 1.45rem;
+      }
+
+      .lead {
+        color: var(--ink-soft);
+        font-size: 1.04rem;
+      }
+
+      .section {
+        position: relative;
+        padding-block: 5rem;
+      }
+
+      .section--sand {
+        background: var(--sand);
+      }
+
+      .section--warm {
+        background: var(--paper-warm);
+      }
+
+      .section-heading {
+        max-width: 680px;
+        margin-bottom: 2.5rem;
+      }
+
+      .section-heading p:last-child {
+        margin-bottom: 0;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 52px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.65rem;
+        padding: 0.85rem 1.2rem;
+        border: 1px solid var(--brown-dark);
+        border-radius: 999px;
+        color: var(--white);
+        background: var(--brown-dark);
+        font-size: 0.88rem;
+        font-weight: 720;
+        line-height: 1.2;
+        text-align: center;
+        text-decoration: none;
+        transition:
+          transform 180ms ease,
+          color 180ms ease,
+          background 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 25px rgba(56, 40, 32, 0.18);
+      }
+
+      .button--light {
+        border-color: var(--white);
+        color: var(--brown-dark);
+        background: var(--white);
+      }
+
+      .button--outline {
+        color: var(--brown-dark);
+        background: transparent;
+      }
+
+      .arrow {
+        font-size: 1.05em;
+        transition: transform 180ms ease;
+      }
+
+      .button:hover .arrow {
+        transform: translateX(3px);
+      }
+
+      /* Header */
+      .site-header {
+        position: fixed;
+        z-index: 100;
+        top: 0;
+        right: 0;
+        left: 0;
+        border-bottom: 1px solid transparent;
+        background: rgba(255, 253, 249, 0.9);
+        backdrop-filter: blur(16px);
+        transition:
+          border-color 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .site-header.is-scrolled {
+        border-color: var(--line);
+        box-shadow: 0 10px 35px rgba(56, 40, 32, 0.05);
+      }
+
+      .nav {
+        display: flex;
+        min-height: 72px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.7rem;
+        text-decoration: none;
+      }
+
+      .brand__mark {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        place-items: center;
+        border: 1px solid var(--sand-deep);
+        border-radius: 50%;
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        font-style: italic;
+      }
+
+      .brand__text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.05;
+      }
+
+      .brand__name {
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        letter-spacing: -0.02em;
+      }
+
+      .brand__role {
+        margin-top: 0.22rem;
+        color: var(--brown);
+        font-size: 0.58rem;
+        font-weight: 750;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .menu-toggle {
+        display: grid;
+        width: 46px;
+        height: 46px;
+        padding: 0;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        color: var(--brown-dark);
+        background: var(--white);
+        cursor: pointer;
+      }
+
+      .menu-toggle__lines,
+      .menu-toggle__lines::before,
+      .menu-toggle__lines::after {
+        display: block;
+        width: 18px;
+        height: 1.5px;
+        background: currentColor;
+        transition: transform 180ms ease;
+      }
+
+      .menu-toggle__lines {
+        position: relative;
+      }
+
+      .menu-toggle__lines::before,
+      .menu-toggle__lines::after {
+        position: absolute;
+        left: 0;
+        content: "";
+      }
+
+      .menu-toggle__lines::before {
+        top: -6px;
+      }
+
+      .menu-toggle__lines::after {
+        top: 6px;
+      }
+
+      .menu-toggle[aria-expanded="true"] .menu-toggle__lines {
+        background: transparent;
+      }
+
+      .menu-toggle[aria-expanded="true"] .menu-toggle__lines::before {
+        top: 0;
+        transform: rotate(45deg);
+      }
+
+      .menu-toggle[aria-expanded="true"] .menu-toggle__lines::after {
+        top: 0;
+        transform: rotate(-45deg);
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        visibility: hidden;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.2rem;
+        padding: 1.2rem 1rem 6rem;
+        background: var(--paper);
+        opacity: 0;
+        transform: translateY(-10px);
+        transition:
+          opacity 180ms ease,
+          transform 180ms ease,
+          visibility 180ms ease;
+      }
+
+      .nav-links.is-open {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .nav-links > a:not(.button) {
+        padding: 0.9rem 0.4rem;
+        border-bottom: 1px solid var(--line);
+        font-family: var(--font-display);
+        font-size: 1.55rem;
+        text-decoration: none;
+      }
+
+      .nav-links .button {
+        margin-top: 1rem;
+      }
+
+      /* Hero */
+      .hero {
+        min-height: 100svh;
+        padding: 7rem 0 3rem;
+        overflow: hidden;
+        background:
+          radial-gradient(
+            circle at 92% 18%,
+            rgba(210, 187, 162, 0.45),
+            transparent 27rem
+          ),
+          linear-gradient(180deg, var(--paper) 0%, var(--paper-warm) 100%);
+      }
+
+      .hero__grid {
+        display: grid;
+        align-items: center;
+        gap: 2.6rem;
+      }
+
+      .hero__copy {
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero__copy h1 em {
+        color: var(--clay);
+        font-weight: 400;
+      }
+
+      .hero__copy .lead {
+        max-width: 590px;
+        margin-bottom: 1.7rem;
+      }
+
+      .hero__actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.8rem;
+      }
+
+      .hero__trust {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem 1.25rem;
+        margin: 1.5rem 0 0;
+        padding: 1.2rem 0 0;
+        border-top: 1px solid var(--line);
+        color: var(--ink-soft);
+        font-size: 0.78rem;
+        font-weight: 650;
+        list-style: none;
+      }
+
+      .hero__trust li::before {
+        margin-right: 0.45rem;
+        color: var(--clay);
+        content: "•";
+      }
+
+      .hero-visual {
+        position: relative;
+        min-height: 440px;
+      }
+
+      .hero-visual__halo {
+        position: absolute;
+        top: 3%;
+        right: 3%;
+        width: 82%;
+        aspect-ratio: 0.78;
+        border: 1px solid rgba(107, 76, 59, 0.18);
+        border-radius: 48% 48% 6rem 6rem;
+        transform: rotate(5deg);
+      }
+
+      .hero-visual__image {
+        position: absolute;
+        inset: 0.6rem 1.2rem 2rem 0;
+        overflow: hidden;
+        border-radius: 12rem 12rem var(--radius-lg) var(--radius-lg);
+        background:
+          radial-gradient(
+            circle at 48% 35%,
+            rgba(255, 255, 255, 0.7),
+            transparent 1px
+          ),
+          linear-gradient(145deg, #e7d7c5 0%, #c3a084 52%, #6b4c3b 100%);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .hero-visual__image::before,
+      .hero-visual__image::after {
+        position: absolute;
+        z-index: 0;
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        border-radius: 50%;
+        content: "";
+      }
+
+      .hero-visual__image::before {
+        width: 120%;
+        height: 82%;
+        right: -66%;
+        bottom: 0;
+      }
+
+      .hero-visual__image::after {
+        width: 110%;
+        height: 74%;
+        right: -54%;
+        bottom: 8%;
+      }
+
+      .hero-visual__image img {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+      }
+
+      .hero-visual__fallback {
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        color: rgba(255, 255, 255, 0.92);
+        font-family: var(--font-display);
+        font-size: clamp(8rem, 40vw, 14rem);
+        font-style: italic;
+        line-height: 1;
+        text-shadow: 0 10px 35px rgba(56, 40, 32, 0.2);
+      }
+
+      .hero-visual__quote {
+        position: absolute;
+        z-index: 3;
+        right: 0;
+        bottom: 0;
+        max-width: 220px;
+        padding: 1.2rem;
+        border-radius: var(--radius-sm);
+        color: var(--brown-dark);
+        background: rgba(255, 253, 249, 0.94);
+        box-shadow: var(--shadow-sm);
+        backdrop-filter: blur(10px);
+      }
+
+      .hero-visual__quote p {
+        margin-bottom: 0.4rem;
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        line-height: 1.15;
+      }
+
+      .hero-visual__quote span {
+        color: var(--ink-soft);
+        font-size: 0.7rem;
+        font-weight: 750;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      /* About */
+      .about-grid {
+        display: grid;
+        gap: 2rem;
+      }
+
+      .about-statement {
+        position: relative;
+        min-height: 330px;
+        padding: 2rem;
+        overflow: hidden;
+        border-radius: var(--radius-lg);
+        color: var(--white);
+        background: var(--brown-dark);
+      }
+
+      .about-statement::after {
+        position: absolute;
+        right: -30%;
+        bottom: -35%;
+        width: 110%;
+        aspect-ratio: 1;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 28px rgba(255, 255, 255, 0.04),
+          0 0 0 56px rgba(255, 255, 255, 0.03);
+        content: "";
+      }
+
+      .about-statement__number {
+        position: relative;
+        z-index: 1;
+        display: block;
+        margin-bottom: 0.8rem;
+        font-family: var(--font-display);
+        font-size: clamp(5rem, 26vw, 8rem);
+        line-height: 0.8;
+        letter-spacing: -0.08em;
+      }
+
+      .about-statement p {
+        position: relative;
+        z-index: 1;
+        max-width: 210px;
+        color: rgba(255, 255, 255, 0.75);
+      }
+
+      .about-copy p:not(.eyebrow) {
+        color: var(--ink-soft);
+      }
+
+      .signature {
+        margin: 1.5rem 0 0;
+        padding-left: 1rem;
+        border-left: 2px solid var(--sand-deep);
+        color: var(--brown-dark) !important;
+        font-family: var(--font-display);
+        font-size: 1.3rem;
+        font-style: italic;
+      }
+
+      .values-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1.6rem;
+      }
+
+      .value-chip {
+        padding: 0.48rem 0.75rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--brown);
+        background: var(--white);
+        font-size: 0.75rem;
+        font-weight: 700;
+      }
+
+      /* Therapy */
+      .therapy-grid {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .therapy-intro {
+        padding: 1.6rem;
+        border-radius: var(--radius-md);
+        background: var(--white);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .therapy-intro p:last-child {
+        margin-bottom: 0;
+      }
+
+      .therapy-points {
+        display: grid;
+        gap: 0.8rem;
+      }
+
+      .therapy-point {
+        display: grid;
+        grid-template-columns: 48px 1fr;
+        gap: 0.9rem;
+        align-items: start;
+        padding: 1.1rem;
+        border: 1px solid rgba(107, 76, 59, 0.1);
+        border-radius: var(--radius-sm);
+        background: rgba(255, 255, 255, 0.48);
+      }
+
+      .therapy-point__number {
+        display: grid;
+        width: 48px;
+        height: 48px;
+        place-items: center;
+        border-radius: 50%;
+        color: var(--brown);
+        background: var(--sand);
+        font-family: var(--font-display);
+        font-size: 1.1rem;
+      }
+
+      .therapy-point h3 {
+        margin-bottom: 0.3rem;
+        font-family: var(--font-body);
+        font-size: 0.95rem;
+        font-weight: 760;
+        letter-spacing: -0.01em;
+      }
+
+      .therapy-point p {
+        margin-bottom: 0;
+        color: var(--ink-soft);
+        font-size: 0.86rem;
+      }
+
+      /* Concerns */
+      .concern-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.7rem;
+      }
+
+      .concern-card {
+        min-height: 145px;
+        padding: 1rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        background: var(--white);
+        transition:
+          transform 180ms ease,
+          border-color 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .concern-card:hover {
+        border-color: var(--sand-deep);
+        box-shadow: var(--shadow-sm);
+        transform: translateY(-3px);
+      }
+
+      .concern-card__mark {
+        display: block;
+        width: 28px;
+        height: 28px;
+        margin-bottom: 1rem;
+        border: 1px solid var(--sand-deep);
+        border-radius: 50% 50% 50% 10%;
+        transform: rotate(45deg);
+      }
+
+      .concern-card h3 {
+        margin-bottom: 0.35rem;
+        font-family: var(--font-body);
+        font-size: 0.9rem;
+        font-weight: 760;
+        letter-spacing: -0.01em;
+      }
+
+      .concern-card p {
+        margin-bottom: 0;
+        color: var(--ink-soft);
+        font-size: 0.76rem;
+        line-height: 1.45;
+      }
+
+      /* Services */
+      .services-layout {
+        display: grid;
+        gap: 1.2rem;
+      }
+
+      .service-tabs {
+        display: flex;
+        gap: 0.5rem;
+        padding-bottom: 0.3rem;
+        overflow-x: auto;
+        scrollbar-width: thin;
+      }
+
+      .service-tab {
+        flex: 0 0 auto;
+        padding: 0.7rem 0.9rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--brown);
+        background: transparent;
+        font-size: 0.78rem;
+        font-weight: 720;
+        cursor: pointer;
+        transition:
+          color 180ms ease,
+          background 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .service-tab[aria-selected="true"] {
+        border-color: var(--brown-dark);
+        color: var(--white);
+        background: var(--brown-dark);
+      }
+
+      .service-panel {
+        padding: 1.5rem;
+        border-radius: var(--radius-md);
+        color: var(--white);
+        background: var(--brown-dark);
+      }
+
+      .service-panel[hidden] {
+        display: none;
+      }
+
+      .service-panel__top {
+        margin-bottom: 1.4rem;
+      }
+
+      .service-panel__top p {
+        margin-bottom: 0;
+        color: rgba(255, 255, 255, 0.66);
+      }
+
+      .service-list {
+        display: grid;
+        gap: 0.65rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .service-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.7rem;
+        padding-top: 0.65rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        color: rgba(255, 255, 255, 0.84);
+        font-size: 0.88rem;
+      }
+
+      .service-list li::before {
+        color: var(--sand-deep);
+        content: "◇";
+      }
+
+      .service-note {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.8rem;
+        padding: 1rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        color: var(--ink-soft);
+        background: var(--white);
+        font-size: 0.8rem;
+      }
+
+      .service-note strong {
+        color: var(--brown-dark);
+      }
+
+      /* Process */
+      .process-list {
+        position: relative;
+        display: grid;
+        gap: 0;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .process-item {
+        position: relative;
+        display: grid;
+        grid-template-columns: 54px 1fr;
+        gap: 1rem;
+        padding-bottom: 1.7rem;
+      }
+
+      .process-item:not(:last-child)::before {
+        position: absolute;
+        top: 54px;
+        bottom: 0;
+        left: 26px;
+        width: 1px;
+        background: var(--sand-deep);
+        content: "";
+      }
+
+      .process-item__number {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: 54px;
+        height: 54px;
+        place-items: center;
+        border: 1px solid var(--sand-deep);
+        border-radius: 50%;
+        background: var(--paper);
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+      }
+
+      .process-item h3 {
+        margin: 0.2rem 0 0.4rem;
+        font-family: var(--font-body);
+        font-size: 1rem;
+        font-weight: 760;
+      }
+
+      .process-item p {
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+      }
+
+      /* Differentials */
+      .differentials-grid {
+        display: grid;
+        gap: 0.9rem;
+      }
+
+      .differential-card {
+        position: relative;
+        min-height: 200px;
+        padding: 1.5rem;
+        overflow: hidden;
+        border-radius: var(--radius-md);
+        background: var(--white);
+      }
+
+      .differential-card:first-child {
+        color: var(--white);
+        background: var(--brown);
+      }
+
+      .differential-card__index {
+        display: block;
+        margin-bottom: 2.5rem;
+        color: var(--clay);
+        font-family: var(--font-display);
+        font-size: 0.85rem;
+      }
+
+      .differential-card:first-child .differential-card__index {
+        color: var(--sand);
+      }
+
+      .differential-card p {
+        margin-bottom: 0;
+        color: var(--ink-soft);
+        font-size: 0.85rem;
+      }
+
+      .differential-card:first-child p {
+        color: rgba(255, 255, 255, 0.72);
+      }
+
+      /* Results */
+      .results-grid {
+        display: grid;
+        gap: 1.5rem;
+      }
+
+      .results-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.7rem;
+      }
+
+      .result-item {
+        padding: 1rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+      }
+
+      .result-item strong {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 1.1rem;
+        font-weight: 400;
+        line-height: 1.25;
+      }
+
+      .result-item span {
+        display: block;
+        margin-top: 0.3rem;
+        color: var(--ink-soft);
+        font-size: 0.72rem;
+      }
+
+      .results-disclaimer {
+        padding: 1.5rem;
+        border-radius: var(--radius-md);
+        background: var(--sand);
+      }
+
+      .results-disclaimer h3 {
+        font-size: 1.5rem;
+      }
+
+      .results-disclaimer p {
+        margin-bottom: 0;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+      }
+
+      /* Products */
+      .product-grid {
+        display: grid;
+        gap: 0.8rem;
+      }
+
+      .product-card {
+        display: flex;
+        min-height: 145px;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 1.3rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        background: var(--white);
+      }
+
+      .product-card__brand {
+        font-family: var(--font-display);
+        font-size: 1.7rem;
+        letter-spacing: -0.03em;
+      }
+
+      .product-card p {
+        margin-bottom: 0;
+        color: var(--ink-soft);
+        font-size: 0.78rem;
+      }
+
+      .products-footer {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+        margin-top: 1.3rem;
+      }
+
+      .products-footer small {
+        color: var(--ink-soft);
+        font-size: 0.72rem;
+      }
+
+      /* FAQ */
+      .faq-list {
+        border-top: 1px solid var(--line);
+      }
+
+      .faq-item {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .faq-item summary {
+        position: relative;
+        padding: 1.2rem 2.5rem 1.2rem 0;
+        font-weight: 720;
+        line-height: 1.35;
+        list-style: none;
+        cursor: pointer;
+      }
+
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-item summary::after {
+        position: absolute;
+        top: 50%;
+        right: 0.2rem;
+        width: 28px;
+        height: 28px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background:
+          linear-gradient(currentColor, currentColor) center / 12px 2px no-repeat,
+          linear-gradient(currentColor, currentColor) center / 2px 12px no-repeat;
+        content: "";
+        transform: translateY(-50%);
+        transition:
+          border-color 180ms ease,
+          background-size 180ms ease;
+      }
+
+      .faq-item[open] summary::after {
+        border-color: var(--sand-deep);
+        background-size:
+          12px 2px,
+          2px 0;
+      }
+
+      .faq-answer {
+        max-width: 720px;
+        padding: 0 2rem 1.3rem 0;
+        color: var(--ink-soft);
+        font-size: 0.9rem;
+      }
+
+      .faq-answer p:last-child {
+        margin-bottom: 0;
+      }
+
+      /* Contact */
+      .contact {
+        padding: 1rem 0 0;
+        background: var(--paper);
+      }
+
+      .contact-card {
+        position: relative;
+        padding: 2.2rem 1.2rem;
+        overflow: hidden;
+        border-radius: var(--radius-lg);
+        color: var(--white);
+        background:
+          radial-gradient(
+            circle at 92% 10%,
+            rgba(210, 187, 162, 0.22),
+            transparent 22rem
+          ),
+          var(--brown-dark);
+      }
+
+      .contact-card::after {
+        position: absolute;
+        right: -12rem;
+        bottom: -16rem;
+        width: 26rem;
+        height: 26rem;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 42px rgba(255, 255, 255, 0.025),
+          0 0 0 84px rgba(255, 255, 255, 0.018);
+        content: "";
+      }
+
+      .contact-card__content {
+        position: relative;
+        z-index: 1;
+        max-width: 750px;
+      }
+
+      .contact-card .eyebrow {
+        color: var(--sand-deep);
+      }
+
+      .contact-card h2 {
+        margin-bottom: 1.2rem;
+      }
+
+      .contact-card p:not(.eyebrow) {
+        max-width: 590px;
+        color: rgba(255, 255, 255, 0.68);
+      }
+
+      .contact-details {
+        display: grid;
+        gap: 0.4rem;
+        margin-top: 1.6rem;
+        font-size: 0.83rem;
+      }
+
+      .contact-details a {
+        width: fit-content;
+        color: rgba(255, 255, 255, 0.78);
+        text-decoration-color: rgba(255, 255, 255, 0.35);
+        text-underline-offset: 3px;
+      }
+
+      .site-footer {
+        padding: 2rem 0 6rem;
+      }
+
+      .footer-row {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        color: var(--ink-soft);
+        font-size: 0.72rem;
+      }
+
+      .footer-row p {
+        margin: 0;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem 1.2rem;
+      }
+
+      .floating-whatsapp {
+        position: fixed;
+        z-index: 90;
+        right: 1rem;
+        bottom: 1rem;
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.75rem 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        border-radius: 999px;
+        color: var(--white);
+        background: #365a43;
+        box-shadow: 0 14px 32px rgba(56, 40, 32, 0.22);
+        font-size: 0.78rem;
+        font-weight: 760;
+        text-decoration: none;
+        transition: transform 180ms ease;
+      }
+
+      .floating-whatsapp:hover {
+        transform: translateY(-3px);
+      }
+
+      .floating-whatsapp .whatsapp-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+      }
+
+      /* Motion */
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition:
+          opacity 600ms ease,
+          transform 600ms ease;
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (min-width: 720px) {
+        .container {
+          width: min(calc(100% - 4rem), var(--container));
+        }
+
+        .section {
+          padding-block: 6.5rem;
+        }
+
+        .hero {
+          padding-top: 8.5rem;
+        }
+
+        .hero__actions {
+          flex-direction: row;
+          align-items: center;
+        }
+
+        .hero__actions .button {
+          min-width: 230px;
+        }
+
+        .hero-visual {
+          min-height: 600px;
+        }
+
+        .about-grid,
+        .therapy-grid,
+        .results-grid {
+          grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+          align-items: center;
+          gap: 4rem;
+        }
+
+        .about-statement {
+          min-height: 480px;
+          padding: 3rem;
+        }
+
+        .therapy-intro {
+          padding: 2.2rem;
+        }
+
+        .concern-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .concern-card {
+          min-height: 175px;
+          padding: 1.25rem;
+        }
+
+        .service-panel {
+          padding: 2.2rem;
+        }
+
+        .service-panel__content {
+          display: grid;
+          grid-template-columns: 0.8fr 1.2fr;
+          gap: 3rem;
+        }
+
+        .service-panel__top {
+          margin-bottom: 0;
+        }
+
+        .process-list {
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          gap: 1rem;
+        }
+
+        .process-item {
+          display: block;
+          padding-bottom: 0;
+        }
+
+        .process-item:not(:last-child)::before {
+          top: 27px;
+          right: -1rem;
+          bottom: auto;
+          left: 54px;
+          width: auto;
+          height: 1px;
+        }
+
+        .process-item h3 {
+          margin-top: 1.2rem;
+        }
+
+        .differentials-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .differential-card {
+          min-height: 250px;
+          padding: 2rem;
+        }
+
+        .differential-card__index {
+          margin-bottom: 4rem;
+        }
+
+        .results-list {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .product-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .products-footer {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        .products-footer small {
+          max-width: 560px;
+        }
+
+        .contact-card {
+          padding: 4rem;
+        }
+
+        .footer-row {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      @media (min-width: 1100px) {
+        .menu-toggle {
+          display: none;
+        }
+
+        .nav-links {
+          position: static;
+          display: flex;
+          visibility: visible;
+          flex-direction: row;
+          align-items: center;
+          gap: 1.35rem;
+          padding: 0;
+          background: transparent;
+          opacity: 1;
+          transform: none;
+        }
+
+        .nav-links > a:not(.button) {
+          padding: 0.4rem 0;
+          border: 0;
+          font-family: var(--font-body);
+          font-size: 0.76rem;
+          font-weight: 680;
+        }
+
+        .nav-links > a:not(.button)::after {
+          display: block;
+          width: 0;
+          height: 1px;
+          margin-top: 0.2rem;
+          background: var(--brown);
+          content: "";
+          transition: width 180ms ease;
+        }
+
+        .nav-links > a:not(.button):hover::after {
+          width: 100%;
+        }
+
+        .nav-links .button {
+          min-height: 42px;
+          margin-top: 0;
+          padding-inline: 1rem;
+          font-size: 0.76rem;
+        }
+
+        .hero {
+          display: grid;
+          padding: 8rem 0 4rem;
+        }
+
+        .hero__grid {
+          grid-template-columns: minmax(0, 1.08fr) minmax(420px, 0.92fr);
+          gap: 5rem;
+        }
+
+        .hero-visual {
+          min-height: min(690px, calc(100svh - 11rem));
+        }
+
+        .about-grid {
+          gap: 7rem;
+        }
+
+        .therapy-grid {
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+          gap: 6rem;
+        }
+
+        .services-layout {
+          grid-template-columns: 250px minmax(0, 1fr);
+          gap: 2rem;
+          align-items: start;
+        }
+
+        .service-tabs {
+          flex-direction: column;
+          overflow: visible;
+        }
+
+        .service-tab {
+          width: 100%;
+          padding: 0.9rem 1rem;
+          border-radius: var(--radius-sm);
+          text-align: left;
+        }
+
+        .service-note {
+          grid-column: 2;
+        }
+
+        .differentials-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .differential-card:nth-child(even) {
+          transform: translateY(1.5rem);
+        }
+
+        .contact-card {
+          padding: 5rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <svg class="icon-sprite" aria-hidden="true">
+      <symbol id="icon-whatsapp" viewBox="0 0 16 16">
+        <path
+          d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.327-5.607M7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.25a6.56 6.56 0 0 1-1.007-3.505c0-3.642 2.96-6.602 6.591-6.602 1.762 0 3.414.69 4.66 1.936a6.558 6.558 0 0 1 1.929 4.66c-.004 3.639-2.964 6.6-6.593 6.6m3.615-4.945c-.197-.1-1.17-.578-1.353-.646-.182-.065-.315-.1-.445.1-.132.197-.513.627-.627.775-.116.132-.23.148-.428.05-.197-.1-.836-.308-1.592-.984-.59-.525-.988-1.176-1.104-1.374-.116-.198-.013-.305.087-.404.09-.088.198-.23.296-.346.1-.116.132-.198.198-.33.065-.132.033-.248-.016-.347-.05-.1-.445-1.076-.61-1.47-.16-.389-.323-.335-.445-.341-.116-.006-.247-.007-.379-.007a.729.729 0 0 0-.528.247c-.182.198-.693.677-.693 1.654s.71 1.916.81 2.049c.098.132 1.394 2.132 3.383 2.992.472.205.84.326 1.129.418.475.151.907.129 1.25.079.38-.058 1.171-.48 1.338-.943.164-.462.164-.858.115-.943-.049-.084-.181-.132-.379-.23"
+        />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+      <div class="container nav">
+        <a class="brand" href="#inicio" aria-label="Quele Almeida — início">
+          <span class="brand__mark" aria-hidden="true">Q</span>
+          <span class="brand__text">
+            <span class="brand__name">Quele Almeida</span>
+            <span class="brand__role">Terapia capilar</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+
+        <nav
+          class="nav-links"
+          id="menu-principal"
+          aria-label="Navegação principal"
+        >
+          <a href="#sobre">Sobre</a>
+          <a href="#terapia">Terapia capilar</a>
+          <a href="#servicos">Tratamentos</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#faq">Dúvidas</a>
+          <a
+            class="button"
+            href="https://wa.me/5571999549631?text=Olá%2C%20Quele!%20Gostaria%20de%20saber%20mais%20sobre%20a%20avaliação%20capilar."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="whatsapp-icon" aria-hidden="true" focusable="false">
+              <use href="#icon-whatsapp"></use>
+            </svg>
+            Agendar avaliação <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio">
+        <div class="container hero__grid">
+          <div class="hero__copy reveal">
+            <p class="eyebrow">Terapia capilar em Dias d'Ávila</p>
+            <h1>
+              Saúde capilar com <em>cuidado, técnica</em> e atenção individual.
+            </h1>
+            <p class="lead">
+              Tratamentos desenvolvidos de acordo com as necessidades do seu
+              couro cabeludo e dos seus fios — porque a saúde vem antes de
+              qualquer transformação estética.
+            </p>
+            <div class="hero__actions">
+              <a
+                class="button"
+                href="https://wa.me/5571999549631?text=Olá%2C%20Quele!%20Gostaria%20de%20agendar%20uma%20avaliação%20capilar."
+                target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="whatsapp-icon" aria-hidden="true" focusable="false">
+                <use href="#icon-whatsapp"></use>
+              </svg>
+              Agendar pelo WhatsApp
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="button button--outline" href="#como-funciona"
+                >Conhecer o atendimento</a
+              >
+            </div>
+            <ul class="hero__trust" aria-label="Informações rápidas">
+              <li>Mais de 15 anos de experiência</li>
+              <li>Atendimento presencial</li>
+              <li>Protocolos personalizados</li>
+            </ul>
+          </div>
+
+          <div
+            class="hero-visual reveal"
+            aria-label="Identidade visual de Quele Almeida"
+          >
+            <div class="hero-visual__halo" aria-hidden="true"></div>
+            <div class="hero-visual__image">
+              <div class="hero-visual__fallback" aria-hidden="true">Q</div>
+              <img
+                src="assets/quele-almeida-hero.jpg"
+                alt="Quele Almeida, terapeuta capilar"
+                data-fallback-image
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="hero-visual__quote">
+              <p>“Minha prioridade é a saúde capilar.”</p>
+              <span>Quele Almeida</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container about-grid">
+          <div class="about-statement reveal">
+            <span class="about-statement__number">15+</span>
+            <p>
+              anos de experiência dedicados à beleza, ao cuidado e à saúde dos
+              cabelos.
+            </p>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="eyebrow">Sobre Quele</p>
+            <h2>Experiência que evoluiu para um cuidado mais profundo.</h2>
+            <p>
+              Ao longo da sua trajetória no mercado da beleza, Quele percebeu
+              que muitas clientes buscavam mudanças estéticas quando os cabelos
+              precisavam, primeiro, recuperar o equilíbrio do couro cabeludo e a
+              saúde dos fios.
+            </p>
+            <p>
+              Essa percepção a levou à especialização em terapia capilar e à
+              construção de um atendimento ético, acolhedor e individualizado —
+              com orientações claras e sem promessas irreais.
+            </p>
+            <p class="signature">
+              “Cuidar de cada cabelo é também acolher a história de quem chega
+              até mim.”
+            </p>
+            <div class="values-row" aria-label="Valores profissionais">
+              <span class="value-chip">Ética</span>
+              <span class="value-chip">Empatia</span>
+              <span class="value-chip">Transparência</span>
+              <span class="value-chip">Excelência</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sand" id="terapia">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Entenda o cuidado</p>
+            <h2>O que é terapia capilar?</h2>
+            <p class="lead">
+              Um acompanhamento que observa o couro cabeludo, a fibra capilar e
+              os hábitos da cliente para construir um plano de cuidados coerente
+              com cada necessidade.
+            </p>
+          </div>
+
+          <div class="therapy-grid">
+            <div class="therapy-intro reveal">
+              <h3>Cada cabelo pede uma escuta diferente.</h3>
+              <p>
+                A avaliação considera o histórico, as químicas realizadas, a
+                rotina de cuidados, as queixas e as características dos fios. A
+                partir disso, são selecionadas técnicas, ativos e tecnologias
+                que podem contribuir para um cabelo mais equilibrado, resistente
+                e saudável.
+              </p>
+            </div>
+
+            <div class="therapy-points">
+              <article class="therapy-point reveal">
+                <span class="therapy-point__number" aria-hidden="true">01</span>
+                <div>
+                  <h3>Olhar individual</h3>
+                  <p>
+                    A condição atual dos fios e do couro cabeludo orienta cada
+                    decisão.
+                  </p>
+                </div>
+              </article>
+              <article class="therapy-point reveal">
+                <span class="therapy-point__number" aria-hidden="true">02</span>
+                <div>
+                  <h3>Protocolo personalizado</h3>
+                  <p>
+                    As etapas e a frequência são definidas de acordo com cada
+                    pessoa.
+                  </p>
+                </div>
+              </article>
+              <article class="therapy-point reveal">
+                <span class="therapy-point__number" aria-hidden="true">03</span>
+                <div>
+                  <h3>Acompanhamento responsável</h3>
+                  <p>
+                    A evolução é observada e o protocolo pode ser ajustado ao
+                    longo das sessões.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="necessidades">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Necessidades acompanhadas</p>
+            <h2>Sinais que merecem cuidado.</h2>
+            <p class="lead">
+              O acompanhamento capilar pode auxiliar no cuidado de diferentes
+              alterações dos fios e do couro cabeludo, com atenção especial aos
+              cabelos crespos e cacheados.
+            </p>
+          </div>
+
+          <div class="concern-grid">
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Queda capilar</h3>
+              <p>
+                Acompanhamento cuidadoso e encaminhamento médico quando
+                necessário.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Quebra e fragilidade</h3>
+              <p>Cuidados voltados à resistência e à recuperação da fibra.</p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Ressecamento</h3>
+              <p>
+                Estratégias de hidratação e nutrição adequadas ao perfil dos
+                fios.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Oleosidade</h3>
+              <p>
+                Higienização e rotina orientadas para favorecer o equilíbrio.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Caspa e descamação</h3>
+              <p>
+                Cuidados suaves e atenção aos sinais apresentados pelo couro
+                cabeludo.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Danos químicos</h3>
+              <p>
+                Recuperação pós-química com etapas definidas de forma
+                individual.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Couro cabeludo sensível</h3>
+              <p>
+                Avaliação atenta para um cuidado mais confortável e responsável.
+              </p>
+            </article>
+            <article class="concern-card reveal">
+              <span class="concern-card__mark" aria-hidden="true"></span>
+              <h3>Transição capilar</h3>
+              <p>
+                Orientação para atravessar cada fase com mais segurança e
+                conhecimento.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--warm" id="servicos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Serviços e tratamentos</p>
+            <h2>Cuidado completo, do diagnóstico visual à rotina dos fios.</h2>
+            <p class="lead">
+              Conheça as frentes de atendimento. A indicação final é sempre
+              feita após a avaliação individual.
+            </p>
+          </div>
+
+          <div class="services-layout reveal">
+            <div
+              class="service-tabs"
+              role="tablist"
+              aria-label="Categorias de tratamentos"
+            >
+              <button
+                class="service-tab"
+                id="tab-avaliacao"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-avaliacao"
+              >
+                Avaliação e acompanhamento
+              </button>
+              <button
+                class="service-tab"
+                id="tab-couro"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-couro"
+                tabindex="-1"
+              >
+                Saúde do couro cabeludo
+              </button>
+              <button
+                class="service-tab"
+                id="tab-fios"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-fios"
+                tabindex="-1"
+              >
+                Recuperação dos fios
+              </button>
+              <button
+                class="service-tab"
+                id="tab-tecnologias"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-tecnologias"
+                tabindex="-1"
+              >
+                Técnicas e tecnologias
+              </button>
+            </div>
+
+            <div
+              class="service-panel"
+              id="panel-avaliacao"
+              role="tabpanel"
+              aria-labelledby="tab-avaliacao"
+            >
+              <div class="service-panel__content">
+                <div class="service-panel__top">
+                  <h3>O ponto de partida</h3>
+                  <p>
+                    Uma leitura detalhada do momento atual ajuda a construir um
+                    cuidado possível, coerente e personalizado.
+                  </p>
+                </div>
+                <ul class="service-list">
+                  <li>Avaliação capilar e do couro cabeludo</li>
+                  <li>Anamnese e histórico de cuidados</li>
+                  <li>Cronograma capilar personalizado</li>
+                  <li>Acompanhamento da evolução</li>
+                </ul>
+              </div>
+            </div>
+
+            <div
+              class="service-panel"
+              id="panel-couro"
+              role="tabpanel"
+              aria-labelledby="tab-couro"
+              hidden
+            >
+              <div class="service-panel__content">
+                <div class="service-panel__top">
+                  <h3>Equilíbrio na raiz</h3>
+                  <p>
+                    O couro cabeludo saudável cria uma base melhor para o
+                    crescimento e a resistência dos fios.
+                  </p>
+                </div>
+                <ul class="service-list">
+                  <li>Higienização terapêutica e esfoliação</li>
+                  <li>Cuidados para oleosidade e sensibilidade</li>
+                  <li>Cuidados para caspa e descamação</li>
+                  <li>Acompanhamento em casos de queda</li>
+                </ul>
+              </div>
+            </div>
+
+            <div
+              class="service-panel"
+              id="panel-fios"
+              role="tabpanel"
+              aria-labelledby="tab-fios"
+              hidden
+            >
+              <div class="service-panel__content">
+                <div class="service-panel__top">
+                  <h3>Força, maciez e vitalidade</h3>
+                  <p>
+                    Etapas combinadas conforme o nível de dano e as
+                    características da fibra capilar.
+                  </p>
+                </div>
+                <ul class="service-list">
+                  <li>Hidratação, nutrição e reconstrução</li>
+                  <li>Reposição de nutrientes</li>
+                  <li>Tratamento de quebra e fragilidade</li>
+                  <li>Recuperação de danos e pós-química</li>
+                </ul>
+              </div>
+            </div>
+
+            <div
+              class="service-panel"
+              id="panel-tecnologias"
+              role="tabpanel"
+              aria-labelledby="tab-tecnologias"
+              hidden
+            >
+              <div class="service-panel__content">
+                <div class="service-panel__top">
+                  <h3>Recursos profissionais</h3>
+                  <p>
+                    Técnicas e equipamentos são selecionados apenas quando fazem
+                    sentido para o protocolo definido.
+                  </p>
+                </div>
+                <ul class="service-list">
+                  <li>LED, laserterapia e alta frequência</li>
+                  <li>Vapor de ozônio e ozonioterapia</li>
+                  <li>Aromaterapia</li>
+                  <li>Massagem capilar</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="service-note">
+              <span aria-hidden="true">ⓘ</span>
+              <span>
+                <strong>Importante:</strong> a terapia capilar não substitui
+                avaliação ou tratamento médico. Sinais que exigem investigação
+                clínica são encaminhados ao profissional de saúde adequado.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="como-funciona">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Como funciona</p>
+            <h2>Um caminho construído com você.</h2>
+            <p class="lead">
+              Do primeiro contato ao acompanhamento, cada etapa acontece com
+              clareza e atenção às respostas do seu cabelo.
+            </p>
+          </div>
+
+          <ol class="process-list">
+            <li class="process-item reveal">
+              <span class="process-item__number">1</span>
+              <div>
+                <h3>Primeiro contato</h3>
+                <p>Você conta sua principal necessidade pelo WhatsApp.</p>
+              </div>
+            </li>
+            <li class="process-item reveal">
+              <span class="process-item__number">2</span>
+              <div>
+                <h3>Avaliação individual</h3>
+                <p>
+                  Histórico, hábitos, couro cabeludo e fibra são observados.
+                </p>
+              </div>
+            </li>
+            <li class="process-item reveal">
+              <span class="process-item__number">3</span>
+              <div>
+                <h3>Protocolo</h3>
+                <p>Técnicas, ativos e frequência são definidos para você.</p>
+              </div>
+            </li>
+            <li class="process-item reveal">
+              <span class="process-item__number">4</span>
+              <div>
+                <h3>Sessões</h3>
+                <p>O cuidado é realizado de forma presencial e acolhedora.</p>
+              </div>
+            </li>
+            <li class="process-item reveal">
+              <span class="process-item__number">5</span>
+              <div>
+                <h3>Evolução</h3>
+                <p>
+                  As respostas são acompanhadas e o plano pode ser ajustado.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--sand" id="diferenciais">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Por que escolher este cuidado</p>
+            <h2>Conhecimento técnico com escuta e responsabilidade.</h2>
+          </div>
+
+          <div class="differentials-grid">
+            <article class="differential-card reveal">
+              <span class="differential-card__index">01 / Experiência</span>
+              <h3>Mais de 15 anos cuidando de cabelos.</h3>
+              <p>
+                Uma trajetória que une prática, atualização e olhar cuidadoso.
+              </p>
+            </article>
+            <article class="differential-card reveal">
+              <span class="differential-card__index">02 / Personalização</span>
+              <h3>Seu protocolo não é igual ao de outra pessoa.</h3>
+              <p>
+                Cada indicação considera o seu momento, histórico e objetivo.
+              </p>
+            </article>
+            <article class="differential-card reveal">
+              <span class="differential-card__index">03 / Acolhimento</span>
+              <h3>Um atendimento que escuta antes de agir.</h3>
+              <p>
+                Informação clara, respeito e espaço para compartilhar suas
+                dúvidas.
+              </p>
+            </article>
+            <article class="differential-card reveal">
+              <span class="differential-card__index"
+                >04 / Responsabilidade</span
+              >
+              <h3>Saúde acima de qualquer promessa estética.</h3>
+              <p>
+                Transparência e encaminhamento médico sempre que for necessário.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="resultados">
+        <div class="container results-grid">
+          <div class="reveal">
+            <p class="eyebrow">Evoluções percebidas</p>
+            <h2>Resultados reais respeitam o tempo de cada cabelo.</h2>
+            <p class="lead">
+              Com o acompanhamento e a continuidade dos cuidados, clientes podem
+              perceber mudanças na resistência, no equilíbrio e na aparência dos
+              fios.
+            </p>
+
+            <div class="results-list">
+              <div class="result-item">
+                <strong>Menos quebra</strong>
+                <span>Fios mais resistentes</span>
+              </div>
+              <div class="result-item">
+                <strong>Mais maciez</strong>
+                <span>Hidratação percebida</span>
+              </div>
+              <div class="result-item">
+                <strong>Mais equilíbrio</strong>
+                <span>Na raiz e no comprimento</span>
+              </div>
+              <div class="result-item">
+                <strong>Mais confiança</strong>
+                <span>Conhecimento para cuidar</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="results-disclaimer reveal">
+            <h3>Cada evolução é única.</h3>
+            <p>
+              Os resultados variam conforme a condição capilar, a causa do
+              problema e a continuidade do acompanhamento. Imagens e depoimentos
+              de clientes só são publicados mediante autorização — porque
+              confiança também se constrói com respeito.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--warm" id="produtos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Cuidado em casa</p>
+            <h2>Produtos selecionados para continuar a sua rotina.</h2>
+            <p class="lead">
+              Consulte indicações, disponibilidade e valores. A recomendação
+              adequada depende das necessidades do seu cabelo.
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <span class="product-card__brand">Toctus</span>
+              <p>
+                Linhas profissionais para diferentes etapas do cuidado capilar.
+              </p>
+            </article>
+            <article class="product-card reveal">
+              <span class="product-card__brand">Terarre</span>
+              <p>
+                Produtos selecionados conforme a rotina e a necessidade dos
+                fios.
+              </p>
+            </article>
+            <article class="product-card reveal">
+              <span class="product-card__brand">Cacau Hair</span>
+              <p>Opções para complementar o protocolo e os cuidados em casa.</p>
+            </article>
+          </div>
+
+          <div class="products-footer reveal">
+            <small>
+              A menção às marcas informa produtos vendidos ou recomendados e não
+              representa parceria oficial.
+            </small>
+            <a
+              class="button button--outline"
+              href="https://wa.me/5571999549631?text=Olá%2C%20Quele!%20Gostaria%20de%20consultar%20os%20produtos%20capilares%20disponíveis."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="whatsapp-icon" aria-hidden="true" focusable="false">
+                <use href="#icon-whatsapp"></use>
+              </svg>
+              Consultar produtos <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Perguntas frequentes</p>
+            <h2>Dúvidas comuns antes da primeira avaliação.</h2>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item">
+              <summary>Por que as pontas do cabelo ficam danificadas?</summary>
+              <div class="faq-answer">
+                <p>
+                  As pontas são a parte mais antiga do fio e acumulam exposição
+                  ao calor, atrito, químicas e perda de nutrientes. Uma
+                  avaliação ajuda a identificar os fatores mais relevantes e a
+                  orientar hidratação, nutrição, reconstrução e corte quando
+                  indicado.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Quantas sessões são necessárias?</summary>
+              <div class="faq-answer">
+                <p>
+                  Não existe um número igual para todas as pessoas. A frequência
+                  e a duração do acompanhamento dependem da condição do couro
+                  cabeludo, do nível de dano e da resposta aos cuidados. Em
+                  muitos casos, as sessões começam semanalmente.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Como funciona a primeira avaliação?</summary>
+              <div class="faq-answer">
+                <p>
+                  Quele conversa com você sobre histórico, químicas, hábitos e
+                  queixas, além de observar o couro cabeludo e a fibra capilar.
+                  Com essas informações, apresenta uma proposta de protocolo
+                  personalizado.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Terapia capilar ajuda na queda?</summary>
+              <div class="faq-answer">
+                <p>
+                  O acompanhamento pode auxiliar nos cuidados do couro cabeludo
+                  e dos fios, mas a queda tem diferentes causas. Queda intensa,
+                  repentina ou persistente precisa de investigação com
+                  dermatologista ou outro profissional de saúde.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                Posso fazer tratamentos após procedimentos químicos?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Sim, desde que a condição dos fios seja avaliada primeiro. O
+                  protocolo pós-química é ajustado ao tipo e ao nível de dano
+                  para evitar sobrecarga e favorecer uma recuperação segura.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Os resultados são iguais para todas as pessoas?</summary>
+              <div class="faq-answer">
+                <p>
+                  Não. A evolução varia conforme a causa do problema, a condição
+                  inicial, os hábitos e a continuidade do cuidado. O objetivo é
+                  acompanhar respostas reais e ajustar o plano quando
+                  necessário.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Quando devo procurar um dermatologista?</summary>
+              <div class="faq-answer">
+                <p>
+                  Procure avaliação médica em casos de queda intensa ou
+                  persistente, falhas, inflamação, feridas, secreções, coceira
+                  forte, suspeita de infecção ou alopecia, e sempre que os
+                  sintomas piorarem ou não apresentarem melhora.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-card__content">
+              <p class="eyebrow">Comece o seu cuidado</p>
+              <h2>
+                Seu cabelo precisa de um cuidado desenvolvido para as
+                necessidades dele.
+              </h2>
+              <p>
+                Fale com Quele, conte o que tem percebido nos seus fios e saiba
+                como funciona a avaliação capilar presencial em Dias d'Ávila.
+              </p>
+              <a
+                class="button button--light"
+                href="https://wa.me/5571999549631?text=Olá%2C%20Quele!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20meu%20cabelo."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="whatsapp-icon" aria-hidden="true" focusable="false">
+                  <use href="#icon-whatsapp"></use>
+                </svg>
+                Falar com Quele Almeida
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+
+              <div class="contact-details">
+                <span
+                  >Dias d'Ávila — Bahia · Atendimento exclusivamente
+                  presencial</span
+                >
+                <a href="tel:+5571999549631">(71) 99954-9631</a>
+                <a href="mailto:quelealmeida.r7@hotmail.com"
+                  >quelealmeida.r7@hotmail.com</a
+                >
+                <a
+                  href="https://www.instagram.com/quellealmeida_/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >@quellealmeida_ no Instagram</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>
+          © <span id="ano"></span> Quele Almeida. Todos os direitos reservados.
+        </p>
+        <div class="footer-links">
+          <a href="#topo">Voltar ao topo</a>
+          <a href="mailto:quelealmeida.r7@hotmail.com">E-mail</a>
+          <a
+            href="https://www.instagram.com/quellealmeida_/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/5571999549631?text=Olá%2C%20Quele!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Conversar com Quele pelo WhatsApp"
+    >
+      <svg class="whatsapp-icon" aria-hidden="true" focusable="false">
+        <use href="#icon-whatsapp"></use>
+      </svg>
+      WhatsApp
+    </a>
+
+    <script>
+      (() => {
+        const header = document.querySelector(".site-header");
+        const menuButton = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".nav-links");
+        const menuLinks = menu.querySelectorAll("a");
+        const desktopBreakpoint = 1100;
+
+        const closeMenu = () => {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Abrir menu");
+          menu.classList.remove("is-open");
+          document.body.classList.remove("menu-open");
+        };
+
+        menuButton.addEventListener("click", () => {
+          const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!isOpen));
+          menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Abrir menu" : "Fechar menu",
+          );
+          menu.classList.toggle("is-open", !isOpen);
+          document.body.classList.toggle("menu-open", !isOpen);
+        });
+
+        menuLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") {
+            closeMenu();
+            menuButton.focus();
+          }
+        });
+
+        window.addEventListener("resize", () => {
+          if (window.innerWidth >= desktopBreakpoint) closeMenu();
+        });
+
+        const updateHeader = () =>
+          header.classList.toggle("is-scrolled", window.scrollY > 12);
+        updateHeader();
+        window.addEventListener("scroll", updateHeader, { passive: true });
+
+        const tabs = [...document.querySelectorAll('[role="tab"]')];
+        const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+
+        const selectTab = (selectedTab, moveFocus = false) => {
+          tabs.forEach((tab) => {
+            const selected = tab === selectedTab;
+            tab.setAttribute("aria-selected", String(selected));
+            tab.tabIndex = selected ? 0 : -1;
+          });
+
+          panels.forEach((panel) => {
+            panel.hidden =
+              panel.id !== selectedTab.getAttribute("aria-controls");
+          });
+
+          if (moveFocus) selectedTab.focus();
+        };
+
+        tabs.forEach((tab, index) => {
+          tab.addEventListener("click", () => selectTab(tab));
+          tab.addEventListener("keydown", (event) => {
+            let nextIndex = null;
+            if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+              nextIndex = (index + 1) % tabs.length;
+            }
+            if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+              nextIndex = (index - 1 + tabs.length) % tabs.length;
+            }
+            if (event.key === "Home") nextIndex = 0;
+            if (event.key === "End") nextIndex = tabs.length - 1;
+
+            if (nextIndex !== null) {
+              event.preventDefault();
+              selectTab(tabs[nextIndex], true);
+            }
+          });
+        });
+
+        document.querySelectorAll("[data-fallback-image]").forEach((image) => {
+          image.addEventListener("error", () => image.remove());
+        });
+
+        const revealItems = document.querySelectorAll(".reveal");
+        const reducedMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+
+        if (reducedMotion || !("IntersectionObserver" in window)) {
+          revealItems.forEach((item) => item.classList.add("is-visible"));
+        } else {
+          const observer = new IntersectionObserver(
+            (entries, currentObserver) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  currentObserver.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+          revealItems.forEach((item) => observer.observe(item));
+        }
+
+        document.getElementById("ano").textContent = new Date().getFullYear();
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HealthAndBeautyBusiness",
+        "name": "Quele Almeida — Terapia Capilar",
+        "description": "Avaliação e acompanhamento capilar personalizado em Dias d'Ávila, Bahia.",
+        "telephone": "+55 71 99954-9631",
+        "email": "quelealmeida.r7@hotmail.com",
+        "sameAs": ["https://www.instagram.com/quellealmeida_/"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dias d'Ávila",
+          "addressRegion": "BA",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
+  </body>
+</html>
