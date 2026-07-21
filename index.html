@@ -15,6 +15,8 @@
       property="og:description"
       content="Saúde capilar com cuidado, técnica e atendimento personalizado."
     />
+    <link rel="icon" type="image/png" href="imgs/logoComFundo.png" />
+    <link rel="preload" as="image" href="imgs/fotoQuele1.PNG" />
     <title>Quele Almeida | Terapia Capilar em Dias d'Ávila</title>
 
     <style>
@@ -310,41 +312,20 @@
       .brand {
         display: inline-flex;
         align-items: center;
-        gap: 0.7rem;
         text-decoration: none;
       }
 
-      .brand__mark {
-        display: grid;
-        width: 38px;
-        height: 38px;
-        place-items: center;
-        border: 1px solid var(--sand-deep);
-        border-radius: 50%;
-        font-family: var(--font-display);
-        font-size: 1.35rem;
-        font-style: italic;
-      }
-
-      .brand__text {
+      .brand__logo-frame {
         display: flex;
-        flex-direction: column;
-        line-height: 1.05;
+        width: clamp(170px, 46vw, 215px);
+        height: 55px;
+        flex: 0 0 auto;
+        align-items: center;
       }
 
-      .brand__name {
-        font-family: var(--font-display);
-        font-size: 1.15rem;
-        letter-spacing: -0.02em;
-      }
-
-      .brand__role {
-        margin-top: 0.22rem;
-        color: var(--brown);
-        font-size: 0.58rem;
-        font-weight: 750;
-        letter-spacing: 0.13em;
-        text-transform: uppercase;
+      .brand__logo {
+        width: 100%;
+        height: auto;
       }
 
       .menu-toggle {
@@ -585,20 +566,6 @@
         object-position: center top;
       }
 
-      .hero-visual__fallback {
-        position: absolute;
-        z-index: 1;
-        inset: 0;
-        display: grid;
-        place-items: center;
-        color: rgba(255, 255, 255, 0.92);
-        font-family: var(--font-display);
-        font-size: clamp(8rem, 40vw, 14rem);
-        font-style: italic;
-        line-height: 1;
-        text-shadow: 0 10px 35px rgba(56, 40, 32, 0.2);
-      }
-
       .hero-visual__quote {
         position: absolute;
         z-index: 3;
@@ -634,46 +601,63 @@
         gap: 2rem;
       }
 
-      .about-statement {
+      .about-portrait {
         position: relative;
         min-height: 330px;
-        padding: 2rem;
         overflow: hidden;
         border-radius: var(--radius-lg);
-        color: var(--white);
-        background: var(--brown-dark);
+        background: var(--sand);
+        box-shadow: var(--shadow-lg);
       }
 
-      .about-statement::after {
+      .about-portrait::after {
         position: absolute;
-        right: -30%;
-        bottom: -35%;
-        width: 110%;
-        aspect-ratio: 1;
-        border: 1px solid rgba(255, 255, 255, 0.16);
-        border-radius: 50%;
-        box-shadow:
-          0 0 0 28px rgba(255, 255, 255, 0.04),
-          0 0 0 56px rgba(255, 255, 255, 0.03);
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          transparent 50%,
+          rgba(56, 40, 32, 0.46) 100%
+        );
         content: "";
       }
 
-      .about-statement__number {
-        position: relative;
-        z-index: 1;
-        display: block;
-        margin-bottom: 0.8rem;
-        font-family: var(--font-display);
-        font-size: clamp(5rem, 26vw, 8rem);
-        line-height: 0.8;
-        letter-spacing: -0.08em;
+      .about-portrait img {
+        width: 100%;
+        height: 100%;
+        min-height: 330px;
+        object-fit: cover;
+        object-position: center 28%;
       }
 
-      .about-statement p {
-        position: relative;
-        z-index: 1;
-        max-width: 210px;
-        color: rgba(255, 255, 255, 0.75);
+      .about-experience {
+        position: absolute;
+        z-index: 2;
+        right: 1rem;
+        bottom: 1rem;
+        left: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: var(--radius-sm);
+        color: var(--white);
+        background: rgba(56, 40, 32, 0.72);
+        box-shadow: var(--shadow-sm);
+        backdrop-filter: blur(10px);
+      }
+
+      .about-experience strong {
+        flex: 0 0 auto;
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        font-weight: 400;
+        line-height: 1;
+      }
+
+      .about-experience span {
+        font-size: 0.75rem;
+        line-height: 1.4;
       }
 
       .about-copy p:not(.eyebrow) {
@@ -711,6 +695,38 @@
       .therapy-grid {
         display: grid;
         gap: 1rem;
+      }
+
+      .therapy-image {
+        position: relative;
+        height: clamp(470px, 62vw, 650px);
+        margin: 0;
+        overflow: hidden;
+        border-radius: var(--radius-md);
+        background: var(--brown-dark);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .therapy-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 62%;
+      }
+
+      .therapy-image figcaption {
+        position: absolute;
+        right: 0.8rem;
+        bottom: 0.8rem;
+        left: 0.8rem;
+        padding: 0.7rem 0.85rem;
+        border-radius: 12px;
+        color: var(--brown-dark);
+        background: rgba(255, 253, 249, 0.9);
+        font-size: 0.72rem;
+        font-weight: 700;
+        line-height: 1.35;
+        backdrop-filter: blur(10px);
       }
 
       .therapy-intro {
@@ -1197,6 +1213,16 @@
         max-width: 750px;
       }
 
+      .contact-card__monogram {
+        position: absolute;
+        z-index: 0;
+        right: -2.5rem;
+        bottom: -2.5rem;
+        width: 220px;
+        opacity: 0.09;
+        pointer-events: none;
+      }
+
       .contact-card .eyebrow {
         color: var(--sand-deep);
       }
@@ -1290,6 +1316,12 @@
         transform: translateY(0);
       }
 
+      @media (max-width: 1099px) {
+        .site-header {
+          top: -1px;
+        }
+      }
+
       @media (min-width: 720px) {
         .container {
           width: min(calc(100% - 4rem), var(--container));
@@ -1324,9 +1356,9 @@
           gap: 4rem;
         }
 
-        .about-statement {
+        .about-portrait,
+        .about-portrait img {
           min-height: 480px;
-          padding: 3rem;
         }
 
         .therapy-intro {
@@ -1414,6 +1446,12 @@
           padding: 4rem;
         }
 
+        .contact-card__monogram {
+          right: 1.5rem;
+          bottom: -4rem;
+          width: 330px;
+        }
+
         .footer-row {
           flex-direction: row;
           align-items: center;
@@ -1496,6 +1534,7 @@
         .therapy-grid {
           grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
           gap: 6rem;
+          align-items: center;
         }
 
         .services-layout {
@@ -1571,10 +1610,14 @@
     <header class="site-header" id="topo">
       <div class="container nav">
         <a class="brand" href="#inicio" aria-label="Quele Almeida — início">
-          <span class="brand__mark" aria-hidden="true">Q</span>
-          <span class="brand__text">
-            <span class="brand__name">Quele Almeida</span>
-            <span class="brand__role">Terapia capilar</span>
+          <span class="brand__logo-frame">
+            <img
+              class="brand__logo"
+              src="imgs/logoSvg.svg"
+              alt="Quele Almeida — Terapia Capilar, Beleza e Estética"
+              width="235"
+              height="55"
+            />
           </span>
         </a>
 
@@ -1652,16 +1695,17 @@
 
           <div
             class="hero-visual reveal"
-            aria-label="Identidade visual de Quele Almeida"
+            aria-label="Retrato de Quele Almeida"
           >
             <div class="hero-visual__halo" aria-hidden="true"></div>
             <div class="hero-visual__image">
-              <div class="hero-visual__fallback" aria-hidden="true">Q</div>
               <img
-                src="assets/quele-almeida-hero.jpg"
-                alt="Quele Almeida, terapeuta capilar"
-                data-fallback-image
-                onerror="this.remove()"
+                src="imgs/fotoQuele1.PNG"
+                alt="Quele Almeida sorrindo em seu espaço de atendimento"
+                width="1254"
+                height="1254"
+                fetchpriority="high"
+                decoding="async"
               />
             </div>
             <div class="hero-visual__quote">
@@ -1674,12 +1718,21 @@
 
       <section class="section" id="sobre">
         <div class="container about-grid">
-          <div class="about-statement reveal">
-            <span class="about-statement__number">15+</span>
-            <p>
-              anos de experiência dedicados à beleza, ao cuidado e à saúde dos
-              cabelos.
-            </p>
+          <div class="about-portrait reveal">
+            <img
+              src="imgs/fotoQuele2.PNG"
+              alt="Quele Almeida em seu espaço profissional"
+              width="1086"
+              height="1448"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="about-experience">
+              <strong>15+</strong>
+              <span>
+                anos dedicados à beleza, ao cuidado e à saúde dos cabelos
+              </span>
+            </div>
           </div>
 
           <div class="about-copy reveal">
@@ -1723,18 +1776,31 @@
           </div>
 
           <div class="therapy-grid">
-            <div class="therapy-intro reveal">
-              <h3>Cada cabelo pede uma escuta diferente.</h3>
-              <p>
-                A avaliação considera o histórico, as químicas realizadas, a
-                rotina de cuidados, as queixas e as características dos fios. A
-                partir disso, são selecionadas técnicas, ativos e tecnologias
-                que podem contribuir para um cabelo mais equilibrado, resistente
-                e saudável.
-              </p>
-            </div>
+            <figure class="therapy-image reveal">
+              <img
+                src="imgs/trabalho1.jpeg"
+                alt="Atendimento de terapia capilar realizado no lavatório"
+                width="2066"
+                height="3672"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                Cuidado realizado com técnica, conforto e atenção a cada etapa.
+              </figcaption>
+            </figure>
 
             <div class="therapy-points">
+              <div class="therapy-intro reveal">
+                <h3>Cada cabelo pede uma escuta diferente.</h3>
+                <p>
+                  A avaliação considera o histórico, as químicas realizadas, a
+                  rotina de cuidados, as queixas e as características dos fios.
+                  A partir disso, são selecionadas técnicas, ativos e tecnologias
+                  que podem contribuir para um cabelo mais equilibrado,
+                  resistente e saudável.
+                </p>
+              </div>
               <article class="therapy-point reveal">
                 <span class="therapy-point__number" aria-hidden="true">01</span>
                 <div>
@@ -2301,6 +2367,15 @@
       <section class="contact" id="contato">
         <div class="container">
           <div class="contact-card reveal">
+            <img
+              class="contact-card__monogram"
+              src="imgs/iniciaisLogoSemFundo.png"
+              alt=""
+              width="6000"
+              height="6000"
+              loading="lazy"
+              aria-hidden="true"
+            />
             <div class="contact-card__content">
               <p class="eyebrow">Comece o seu cuidado</p>
               <h2>
@@ -2352,6 +2427,12 @@
           © <span id="ano"></span> Quele Almeida. Todos os direitos reservados.
         </p>
         <div class="footer-links">
+          <a
+            href="https://clarti.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Desenvolvido por ClarTI</a
+          >
           <a href="#topo">Voltar ao topo</a>
           <a href="mailto:quelealmeida.r7@hotmail.com">E-mail</a>
           <a
@@ -2457,10 +2538,6 @@
               selectTab(tabs[nextIndex], true);
             }
           });
-        });
-
-        document.querySelectorAll("[data-fallback-image]").forEach((image) => {
-          image.addEventListener("error", () => image.remove());
         });
 
         const revealItems = document.querySelectorAll(".reveal");
