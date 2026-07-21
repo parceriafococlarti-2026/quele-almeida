@@ -7,7 +7,7 @@
       name="description"
       content="Quele Almeida é terapeuta capilar em Dias d'Ávila, Bahia. Avaliação individual e cuidados personalizados para o couro cabeludo e os fios."
     />
-    <meta name="theme-color" content="#fffdf9" />
+    <meta name="theme-color" content="#ffe5cc" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Quele Almeida | Terapia Capilar" />
@@ -22,6 +22,7 @@
     <style>
       :root {
         --paper: #fffdf9;
+        --nav-bg: #ffe5cc;
         --paper-warm: #faf5ee;
         --sand: #f1e7da;
         --sand-deep: #d2bba2;
@@ -287,8 +288,10 @@
         right: 0;
         left: 0;
         isolation: isolate;
+        padding-top: 12px;
+        padding-bottom: 12px;
         border-bottom: 1px solid transparent;
-        background: var(--paper);
+        background: var(--nav-bg);
         transition:
           background-color 180ms ease,
           border-color 180ms ease,
@@ -297,7 +300,7 @@
 
       .site-header.is-scrolled {
         border-color: var(--line);
-        background: var(--paper);
+        background: var(--nav-bg);
         box-shadow: 0 10px 35px rgba(56, 40, 32, 0.08);
       }
 
@@ -316,16 +319,22 @@
       }
 
       .brand__logo-frame {
+        position: relative;
         display: flex;
-        width: clamp(170px, 46vw, 215px);
-        height: 55px;
+        width: clamp(180px, 46vw, 225px);
+        aspect-ratio: 500 / 164;
         flex: 0 0 auto;
         align-items: center;
+        overflow: hidden;
       }
 
       .brand__logo {
+        position: absolute;
+        top: 0;
+        left: 0;
         width: 100%;
         height: auto;
+        transform: translateY(-32.4%);
       }
 
       .menu-toggle {
@@ -415,7 +424,7 @@
         align-items: stretch;
         gap: 0.2rem;
         padding: 1.2rem 1rem 6rem;
-        background: var(--paper);
+        background: var(--nav-bg);
         opacity: 0;
         transform: translateY(-10px);
         transition:
@@ -1462,9 +1471,7 @@
       @media (min-width: 1100px) {
         .site-header,
         .site-header.is-scrolled {
-          background: rgba(255, 253, 249, 0.9);
-          -webkit-backdrop-filter: blur(16px);
-          backdrop-filter: blur(16px);
+          background: var(--nav-bg);
         }
 
         .menu-toggle {
@@ -1613,10 +1620,10 @@
           <span class="brand__logo-frame">
             <img
               class="brand__logo"
-              src="imgs/logoSvg.svg"
+              src="imgs/logoComFundo.png"
               alt="Quele Almeida — Terapia Capilar, Beleza e Estética"
-              width="235"
-              height="55"
+              width="500"
+              height="500"
             />
           </span>
         </a>
